@@ -1,0 +1,7 @@
+1. Copia BreachListener.java dentro src/main/java/org/example/
+2. Incolla i metodi di AdditionalItemFactory_modifica.java dentro AdditionalItemFactory.java
+3. Incolla le righe di ObjectsMenuListener_modifica.java dentro openMenu() in ObjectsMenuListener.java
+4. Registra il listener in ArmiAtlPlugin.java -> onEnable():
+   getServer().getPluginManager().registerEvents(new BreachListener(this, this.additionalItems), this);
+5. In UtilityItemsListener.java, cambia la lunghezza della barra (barLength / totalBlocks) da 20 a 12 per tronchesi, manette e corda.
+6. Compila con: mvn clean package
