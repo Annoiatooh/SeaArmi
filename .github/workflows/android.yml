@@ -2,9 +2,9 @@ name: Java CI with Maven
 
 on:
   push:
-    branches: [ "main" ]
+    branches: ["main"]
   pull_request:
-    branches: [ "main" ]
+    branches: ["main"]
 
 jobs:
   build:
@@ -22,13 +22,11 @@ jobs:
           cache: maven
 
       - name: Build with Maven
-        run: |
-          mvn -B package \
-            --file AtlantisWeapons.jar_Decompiler.com/META-INF/maven/com.atlantisrp/AtlantisWeapons/pom.xml
+        run: mvn -B package --file 0-ArmiAtl.jar.src/META-INF/maven/org.example/GunsPlugin/pom.xml
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: AtlantisWeapons
-          path: AtlantisWeapons.jar_Decompiler.com/META-INF/maven/com.atlantisrp/AtlantisWeapons/target/*.jar
+          path: 0-ArmiAtl.jar.src/META-INF/maven/org.example/GunsPlugin/target/*.jar
           if-no-files-found: error
